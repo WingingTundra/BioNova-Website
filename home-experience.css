@@ -1,0 +1,85 @@
+.nova-home{--nova-bg:#090d17;--nova-ink:#f3f3fc;--nova-muted:#9ca9ba;background:var(--nova-bg);color:var(--nova-ink)}
+.nova-journey{height:220svh;position:relative;background:radial-gradient(ellipse at 27% 30%,#20203d80,transparent 48%),#090d17}
+.nova-stage{position:sticky;top:72px;min-height:calc(100svh - 72px);overflow:hidden;isolation:isolate}
+.nova-stage:before{content:'';position:absolute;inset:0;z-index:-1;opacity:.18;background-image:radial-gradient(#90a3cf 1px,transparent 1px);background-size:47px 47px;mask-image:linear-gradient(90deg,#000,transparent)}
+.nova-stage-inner{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:calc(100svh - 158px);gap:3vw}
+.nova-eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.08em;color:#a8b6ca;margin-bottom:28px;font-weight:500}
+.nova-eyebrow>span{height:6px;width:6px;border-radius:50%;background:#91efd4;box-shadow:0 0 16px #91efd4}
+.nova-hero-copy{position:relative;z-index:2;padding:54px 0}
+.nova-hero-copy h1{font-size:clamp(47px,5.6vw,88px);font-weight:850;line-height:1.5;letter-spacing:-.055em;margin:0 0 20px}
+.nova-hero-copy h1 em{font-style:normal;color:#bea4ff}
+.nova-intro{font-size:15px;line-height:2.1;color:#aeb8c9;max-width:440px}
+.nova-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:34px}
+.nova-primary,.nova-secondary{display:inline-flex;align-items:center;justify-content:center;gap:20px;font-size:13px;font-weight:600;transition:background .2s,transform .2s}
+.nova-primary{background:#c7b5ff;color:#141329;padding:16px 22px;border-radius:6px}.nova-primary:hover{background:#ddcfff;transform:translateY(-3px)}
+.nova-secondary{color:#e0e6f1;padding:12px 0}.nova-secondary:hover{color:#99efda}
+.nova-home a:focus-visible,.nova-home button:focus-visible{outline:2px solid #94f0d6;outline-offset:7px}
+.nova-hero-meta{display:flex;align-items:center;gap:16px;margin-top:56px;font-size:10px;color:#9daabd}.nova-hero-meta i{width:3px;height:3px;border-radius:50%;background:#8190a9}
+.nova-science{position:relative;aspect-ratio:1;direction:ltr;min-width:0}
+.nova-molecule{position:absolute;width:100%;height:100%;inset:0;filter:drop-shadow(0 0 18px #8e75d825)}
+.nova-science-ring{position:absolute;inset:12%;border:1px solid #9b92db19;border-radius:50%;box-shadow:0 0 90px #8874ff0a,inset 0 0 75px #7f5cff09}
+.nova-science-ring:before,.nova-science-ring:after{content:'';position:absolute;inset:-10%;border:1px dashed #8497c11a;border-radius:50%;transform:rotateX(58deg) rotateZ(-30deg)}.nova-science-ring:after{transform:rotateY(58deg) rotateZ(30deg)}
+.nova-science-caption{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;gap:8px;color:#92a0b5;font-size:8px;letter-spacing:.18em}.nova-live{color:#a5e2d5}
+.nova-science-bottom{position:absolute;bottom:0;inset-inline:0;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#8c9bb2;direction:rtl}.nova-science-bottom button{border:1px solid #7f90af50;border-radius:50%;padding:9px;color:#c3d1e8;cursor:pointer}
+.nova-coordinate{position:absolute;left:0;top:50%;font-size:8px;letter-spacing:.2em;writing-mode:vertical-rl;color:#66768e}
+.nova-stage-footer{display:flex;align-items:center;justify-content:space-between;min-height:80px;border-top:1px solid #ffffff12;font-size:9px;letter-spacing:.14em;color:#8492a7}.nova-stage-footer a{display:flex;align-items:center;gap:14px;letter-spacing:0;font-size:11px;color:#c0cada}
+.nova-orbit{pointer-events:none;position:absolute;border:1px solid #ba9cff12;border-radius:50%;width:125vw;height:55vh;z-index:-1;transform:rotate(-20deg);top:15%;right:-50vw}.nova-orbit-two{top:65%;right:-20vw;transform:rotate(16deg);border-color:#93e7d010}
+.nova-discover{position:relative;z-index:3;pointer-events:none;margin-top:16svh;padding-top:55px;padding-bottom:55px;background:linear-gradient(90deg,transparent,#090d17 65%);width:100%;min-height:55svh}.nova-discover>*{max-width:490px}.nova-discover a{pointer-events:auto}.nova-discover h2{font-size:clamp(26px,3.1vw,46px);line-height:1.65;font-weight:750;margin-bottom:20px}.nova-discover h2 span{color:#a895d9}.nova-discover>p:not(.nova-eyebrow){color:#a6b3c7;font-size:14px;line-height:2;max-width:400px;margin-bottom:20px}
+.nova-paths{padding-top:110px;padding-bottom:110px;scroll-margin-top:100px}.nova-section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}.nova-section-top h2{font-size:clamp(26px,3vw,40px);font-weight:750;line-height:1.65}.nova-section-top h2 span{color:#9ca9bc}.nova-section-top>p{font-size:13px;line-height:2;color:#98a8be}.nova-section-top .nova-eyebrow{font-size:10px;margin-bottom:18px;color:#b9a4f1}
+.nova-path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.nova-path{--path-color:#9debd6;background:linear-gradient(155deg,#14272a66,#111824 65%);border:1px solid #6a829630;padding:30px 26px;border-radius:12px;transition:transform .3s,border-color .3s;display:flex;flex-direction:column}.nova-path:hover{transform:translateY(-8px);border-color:var(--path-color)}.nova-path-purple{--path-color:#bfa4f7;background:linear-gradient(155deg,#28213d88,#111824 65%)}.nova-path-peach{--path-color:#ecc3a8;background:linear-gradient(155deg,#35292366,#111824 65%)}.nova-path-top{display:flex;justify-content:space-between;align-items:center;color:var(--path-color);margin-bottom:45px}.nova-path-top span{font-size:11px;color:#8591a6}.nova-path-label{font-size:10px;color:var(--path-color);margin-bottom:13px}.nova-path h3{font-size:19px;font-weight:700;margin-bottom:15px}.nova-path-description{color:#a3afc2;font-size:12px;line-height:2.15;flex:1}.nova-path-action{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff13;padding-top:22px;margin-top:30px;font-size:11px;color:var(--path-color)}
+.nova-home>section:not(.nova-journey):not(.nova-paths){border-color:#ffffff12;background-color:#0d1320;color:#eef1f8}.nova-home>section:nth-of-type(even):not(.nova-paths){background-color:#0b101c}.nova-home .text-navy{color:#eef1fa}.nova-home .text-muted-foreground{color:#a0aec2}.nova-home .text-primary{color:#bea4ff}.nova-home .bg-white{background-color:#141d2c}.nova-home .bg-secondary\/60{background-color:#121c2c}.nova-home .border-slate-200{border-color:#ffffff17}.nova-home input{color:#edf2ff;background:#0c1320;border-color:#52627d}.nova-home input::placeholder{color:#a4b2c8}.nova-home .bg-accent{background:#27213f;color:#e3d8ff}.nova-home>section{scroll-margin-top:90px}.nova-layout>header{background:#090d17ed;border-color:#ffffff14}.nova-layout>header .text-slate-700{color:#c8d0e0}.nova-layout>header .text-slate-600{color:#aebbd0}
+@media(min-width:1500px){.nova-stage-inner{gap:70px}}
+@media(max-width:900px){.nova-stage-inner{gap:0;grid-template-columns:1.1fr 1fr}.nova-hero-copy h1{font-size:48px}.nova-intro{font-size:13px}.nova-actions{gap:12px}.nova-hero-meta{gap:8px;font-size:8px}.nova-path-grid{gap:12px}.nova-path{padding:24px 18px}.nova-path h3{font-size:16px}}
+@media(max-width:640px){.nova-journey{height:auto}.nova-stage{position:relative;top:0;min-height:0}.nova-stage-inner{display:flex;flex-direction:column;gap:0;min-height:0}.nova-hero-copy{padding:46px 0 0;width:100%}.nova-hero-copy h1{font-size:48px;line-height:1.4}.nova-eyebrow{font-size:9px;margin-bottom:20px}.nova-intro{font-size:13px;line-height:2}.nova-actions{margin-top:25px;gap:20px}.nova-primary{font-size:11px;padding:14px 16px}.nova-secondary{font-size:11px}.nova-hero-meta{margin-top:26px;font-size:9px;gap:12px}.nova-science{width:100%;max-width:410px;margin-top:30px;margin-bottom:25px}.nova-stage-footer{min-height:65px}.nova-stage-footer>span{display:none}.nova-discover{margin-top:0;background:#0d1421;min-height:0;padding-top:55px;padding-bottom:55px}.nova-discover h2{font-size:26px}.nova-discover>p:not(.nova-eyebrow){font-size:12px}.nova-paths{padding-block:60px}.nova-section-top{display:block;margin-bottom:28px}.nova-section-top>p{margin-top:20px;font-size:12px}.nova-path-grid{grid-template-columns:1fr;gap:16px}.nova-path{padding:25px}.nova-path-top{margin-bottom:26px}.nova-path h3{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.nova-home *, .nova-home *:before,.nova-home *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Light is a complete palette; .dark keeps the original night composition. */
+:root:not(.dark) .nova-home{--nova-bg:#faf9fd;--nova-ink:#24253c;--nova-muted:#626c81;color:var(--nova-ink)}
+:root:not(.dark) .nova-journey{background:radial-gradient(ellipse at 27% 30%,#d8cdf666,transparent 58%),#faf9fd}
+:root:not(.dark) .nova-stage:before{background-image:radial-gradient(#6c5a99 1px,transparent 1px);opacity:.14}
+:root:not(.dark) .nova-eyebrow,:root:not(.dark) .nova-intro,:root:not(.dark) .nova-hero-meta,:root:not(.dark) .nova-science-caption,:root:not(.dark) .nova-science-bottom,:root:not(.dark) .nova-coordinate,:root:not(.dark) .nova-stage-footer,:root:not(.dark) .nova-section-top>p{color:#60677d}
+:root:not(.dark) .nova-hero-copy h1 em,:root:not(.dark) .nova-discover h2 span{color:#7751b5}
+:root:not(.dark) .nova-secondary,:root:not(.dark) .nova-stage-footer a{color:#513976}
+:root:not(.dark) .nova-primary{background:#654199;color:#fff;box-shadow:0 7px 24px #65419924}
+:root:not(.dark) .nova-primary:hover{background:#51317f}
+:root:not(.dark) .nova-hero-meta i{background:#80718f}
+:root:not(.dark) .nova-science-ring{border-color:#6f579d28;box-shadow:inset 0 0 75px #b59ace10}
+:root:not(.dark) .nova-science-ring:before,:root:not(.dark) .nova-science-ring:after{border-color:#6f579d25}
+:root:not(.dark) .nova-science-bottom button{color:#50377d;border-color:#765a9e50}
+:root:not(.dark) .nova-live{color:#206e64}
+:root:not(.dark) .nova-orbit{border-color:#8e73af20}
+:root:not(.dark) .nova-discover{background:linear-gradient(90deg,transparent,#faf9fd 65%)}
+:root:not(.dark) .nova-discover>p:not(.nova-eyebrow){color:#586278}
+:root:not(.dark) .nova-stage-footer{border-color:#5b497b20}
+:root:not(.dark) .nova-section-top h2 span{color:#6e768c}
+:root:not(.dark) .nova-section-top .nova-eyebrow{color:#76549e}
+:root:not(.dark) .nova-path{--path-color:#25786b;background:linear-gradient(140deg,#eaf5ef,#fff 65%);border-color:#dce5e3;box-shadow:0 6px 30px #2c284407}
+:root:not(.dark) .nova-path-purple{--path-color:#7950af;background:linear-gradient(140deg,#f0eafa,#fff 65%)}
+:root:not(.dark) .nova-path-peach{--path-color:#965d3d;background:linear-gradient(140deg,#fbf0e7,#fff 65%)}
+:root:not(.dark) .nova-path-description,:root:not(.dark) .nova-path-top span{color:#606b7f}
+:root:not(.dark) .nova-path-action{border-color:#253d5920}
+:root:not(.dark) .nova-home>section:not(.nova-journey):not(.nova-paths){background:#f3f2f8;color:#282b40;border-color:#dedde9}
+:root:not(.dark) .nova-home>section:nth-of-type(even):not(.nova-paths){background:#faf9fd}
+:root:not(.dark) .nova-home .text-navy{color:#282b40}
+:root:not(.dark) .nova-home .text-muted-foreground{color:#606b7f}
+:root:not(.dark) .nova-home .text-primary{color:#7545ad}
+:root:not(.dark) .nova-home .bg-white{background:#fff}
+:root:not(.dark) .nova-home .border-slate-200{border-color:#dfdce9}
+:root:not(.dark) .nova-home input{background:#fff;color:#282b40;border-color:#c9c5d8}
+:root:not(.dark) .nova-home input::placeholder{color:#6b7181}
+:root:not(.dark) .nova-home .bg-accent{background:#eee8f8;color:#56357f}
+:root:not(.dark) .nova-layout>header{background:#faf9fdf5;border-color:#dedde9}
+:root:not(.dark) .nova-layout>header .text-slate-700{color:#424356}
+:root:not(.dark) .nova-layout>header .text-slate-600{color:#606779}
+/* Course and podcast panels keep their intentional dark surfaces in both modes. */
+.nova-home>section.bg-navy{background:#11182b!important;color:#fff!important}.nova-home>section.bg-navy .text-navy{color:#fff}
+@media(max-width:640px){:root:not(.dark) .nova-discover{background:#f1eef8}}
+.nova-copy-stack{display:grid;align-items:center;min-width:0}.nova-copy-stack>.nova-hero-copy,.nova-copy-stack>.nova-discover{grid-area:1/1;transition:opacity .4s,visibility .4s}
+.nova-copy-stack>.nova-discover,:root:not(.dark) .nova-copy-stack>.nova-discover{position:relative;z-index:3;margin:0;padding:54px 0;background:none;min-height:0;width:auto;opacity:0;visibility:hidden;pointer-events:none}
+.nova-discover-marker{position:absolute;top:95svh;scroll-margin-top:100px}
+.is-discover .nova-hero-copy{opacity:0;visibility:hidden;pointer-events:none}.is-discover .nova-copy-stack>.nova-discover{opacity:1;visibility:visible;pointer-events:auto}
+@media(max-width:640px){.nova-copy-stack{width:100%;display:block}.nova-copy-stack>.nova-hero-copy{visibility:visible;opacity:1;pointer-events:auto}.nova-copy-stack>.nova-discover{display:none}.nova-discover-marker{top:65svh}}
+
+:root:not(.dark) .is-discover .nova-copy-stack>.nova-discover{opacity:1;visibility:visible;pointer-events:auto}
+
+/* Particle glows are rendered in the canvas; mobile avoids a full-surface blur pass. */
+@media(max-width:640px){.nova-molecule{filter:none}.nova-science-ring{box-shadow:none}.nova-orbit{display:none}}

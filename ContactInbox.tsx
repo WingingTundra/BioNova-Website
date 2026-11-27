@@ -1,0 +1,4 @@
+import {ArchiveButton} from './ArchiveControls'
+import {useEffect,useState} from 'react'
+import {apiJson} from '@/lib/api'
+export function ContactInbox(){const [items,setItems]=useState<any[]>([]),[error,setError]=useState('');const load=()=>apiJson('/api/admin/contact/messages').then(setItems).catch(e=>setError(e.message));useEffect(()=>{load();const t=setInterval(load,10000);return()=>clearInterval(t)},[]);return <section className="border rounded-xl p-5 my-5 space-y-3"><h2 className="font-bold">درخواست‌های مشاوره و فرم تماس</h2>{error&&<p role="alert">{error}</p>}{items.map(m=><article className="border rounded p-3" key={m.id}><ArchiveButton kind="contacts" id={m.id} onDone={load}/><strong>{m.name} — {m.subject}</strong><p className="whitespace-pre-wrap">{m.message}</p><p dir="ltr">{m.email} {m.phone}</p><p className="text-xs">{new Date(m.createdAt).toLocaleString('fa-IR')}</p></article>)}</section>}

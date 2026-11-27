@@ -1,0 +1,4 @@
+import {Eye,EyeOff} from 'lucide-react'
+import {useState,type InputHTMLAttributes} from 'react'
+export const PASSWORD_REQUIREMENTS='۱۲ تا ۱۲۸ نویسه، دست‌کم یک حرف بزرگ انگلیسی (A–Z)، یک رقم انگلیسی (0–9) و یک نشانه ویژه ASCII مانند !@#$%.'
+export function PasswordField(props:InputHTMLAttributes<HTMLInputElement>){const [show,setShow]=useState(false);return <div className="relative"><input {...props} type={show?'text':'password'} className={`h-10 w-full rounded-md border px-3 py-2 bg-transparent pr-12 ${props.className||''}`} /><button type="button" aria-label={show?'پنهان کردن رمز':'نمایش رمز'} aria-pressed={show} onClick={()=>setShow(!show)} className="absolute right-2 top-1/2 -translate-y-1/2 text-xs border rounded px-2 py-1">{show?<EyeOff className="h-4 w-4"/>:<Eye className="h-4 w-4"/>}</button></div>}
